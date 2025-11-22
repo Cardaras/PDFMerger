@@ -1,0 +1,4 @@
+pypdf
+tkinterdnd2
+pymupdf
+Pillow
